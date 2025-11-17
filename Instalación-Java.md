@@ -2,7 +2,7 @@
 
 _En este momento, la última versión estable de Java es "Java 25", que a la fecha es una versión de soporte a largo plazo (LTS)._
 
-   1\. Descargar Java de Oracle
+   1\. Descargar Java de Oracle (También puedes descargar otras versioens como Adptium Open JDK, etc...)
 
 > Info: https://www.oracle.com/java/technologies/downloads/#jdk25-windows
 >
