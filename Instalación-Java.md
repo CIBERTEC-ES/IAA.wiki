@@ -13,6 +13,6 @@ _En este momento, la última versión estable de Java es "Java 25", que a la fec
 
 > java --version
 
-4. Si muestra resultado indicando la verisón de Java, entonces todo está instalado
+4. Si muestra resultado indicando la verisón de Java (similar a la imagen), entonces todo está instalado.
 
 <img width="807" height="95" alt="image" src="https://github.com/user-attachments/assets/437e8851-14a5-45ea-bd2b-e84cc9bfc29b" />
