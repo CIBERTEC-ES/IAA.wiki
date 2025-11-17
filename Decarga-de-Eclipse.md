@@ -1,6 +1,6 @@
 # **Pasos para descargar e Iniciar Eclipse**
 
-_En este momento, la última versión estable es "**2025‑03 R**", que a la fecha es una versión de soporte a largo plazo (LTS)._
+_En este momento, la última versión estable es "**2025‑09 R**", que a la fecha es una versión de soporte a largo plazo (LTS)._
 
 ## 1\. Descargar desde Eclipse Foundation
 
