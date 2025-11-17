@@ -13,5 +13,5 @@
 # 5) Iniciará el proceso de descarga, seleccionar el ícono de carga para ver el proceso
 <img width="846" height="323" alt="image" src="https://github.com/user-attachments/assets/0d6b489d-ef28-41c5-a3e9-76bf172129c3" />
 
-# 6) Al finalizar pedirá que reinicies eclipse y acepta y listo.
+# 6) Al finalizar pedirá que reinicies eclipse, acepta y listo.
 <img width="508" height="161" alt="image" src="https://github.com/user-attachments/assets/82602751-aa2f-46a9-a763-6d19f70e9ad6" />
