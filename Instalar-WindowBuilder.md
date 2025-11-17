@@ -1,7 +1,7 @@
 # 1) Abrir MarketPlace, desde eclipse.
 <img width="877" height="491" alt="image" src="https://github.com/user-attachments/assets/e694cfc4-a682-4265-a203-ac778b6fcbb5" />
 
-# 2) En el campo de búsqueda de la siguiente ventane scribe "WindowBuilder" y debe seleccionar "Install" al Plugin "WindowBuilder Current"
+# 2) En el campo de búsqueda de la siguiente ventana scribe "WindowBuilder" y debe seleccionar "Install" al Plugin "WindowBuilder Current"
 <img width="1082" height="677" alt="image" src="https://github.com/user-attachments/assets/50f2f225-702e-4005-a292-1873e8f6ef51" />
 
 # 3) Selecciona todos los checks disponibles y la opción confirmar
