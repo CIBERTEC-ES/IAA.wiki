@@ -17,7 +17,7 @@ _En este momento, la última versión estable es "**2025‑09 R**", que a la fec
 ## 4\. En la ventana siguiente seleccionar "Dowload"
 <img width="1097" height="410" alt="image" src="https://github.com/user-attachments/assets/3d7e733e-279d-49d7-9cbc-9e6d1b0da38f" />
 
-## 5\. Al finalizar la descarga mover el archivo a una ubicación de su prerencia.
+## 5\. Al finalizar la descarga mover el archivo a una ubicación de su preferencia.
 
 ## 6\. Descomprimir el archivo "eclipse-jee-{Version}-R-win32-x86_64.zip" y abrir el archivo eclipse.exe
 <img width="707" height="435" alt="image" src="https://github.com/user-attachments/assets/5f545f78-bd44-4ac7-9b8b-32ba4d52e7d8" />
