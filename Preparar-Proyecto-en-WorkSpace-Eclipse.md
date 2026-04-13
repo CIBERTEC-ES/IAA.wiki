@@ -1,11 +1,12 @@
 # 1. Abrir eclipse y crear un nuevo Workspace con la nomenclatura:
-* **SolucionT2_Nombre_Apellido**
+**SolucionT2_Nombre_Apellido_WorkSpace**
 > Donde Nombre_Apellido es su nombre y apellido de estudiante
-<img width="745" height="409" alt="image" src="https://github.com/user-attachments/assets/72042770-498a-42f0-a28b-212ab866851d" />
+<img width="751" height="413" alt="image" src="https://github.com/user-attachments/assets/0018dd00-1fcc-4fca-add5-dced6d04e4fc" />
+
 
 # 2. Crear Proyecto en WorkSpace
 ## 2.1 Primero asegurarse de estar en la perspectiva de Java
-<img width="1447" height="676" alt="image" src="https://github.com/user-attachments/assets/09fe35a3-0e53-4045-88c0-84703481743f" />
+<img width="1819" height="738" alt="image" src="https://github.com/user-attachments/assets/1ce2b6bf-0b30-4597-9c50-876111be8bb8" />
 
 ## 2.2 Seleccionar la siguiente opción para crear un nuevo proyecto java.
 <img width="1130" height="690" alt="image" src="https://github.com/user-attachments/assets/458693dd-a25b-4bf6-9fad-301a4a1b8391" />
