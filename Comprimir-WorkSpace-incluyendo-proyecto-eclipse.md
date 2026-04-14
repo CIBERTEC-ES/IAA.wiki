@@ -12,4 +12,4 @@
 # 3) Archivo comprimido
 <img width="1220" height="166" alt="image" src="https://github.com/user-attachments/assets/feafa90d-a409-4b21-a8b5-a0e6677105f5" />
 
-# 4) Antes de enviar su solución verificar que su proyecto llamado **SolucionT2_Nombre_Apellido** se encuentre dentro del archivo comprimido SolucionT2_Nombre_Apellido_WorkSpace.zip
+# 4) Antes de enviar su solución verificar que su proyecto llamado **SolucionT2_Nombre_Apellido_WorkSpace** se encuentre dentro del archivo comprimido SolucionT2_Nombre_Apellido_WorkSpace.zip
