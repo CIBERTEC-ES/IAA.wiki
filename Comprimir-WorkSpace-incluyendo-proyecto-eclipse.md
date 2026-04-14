@@ -6,6 +6,8 @@
 # 2) Seleccionar la carpeta que contiene su WorkSpace y comprimir
 > Imagen referencial, puede usar otra manera de comprimir el worspace
 
+# Para poder continuar, debe cerrar la instancia de eclipse en donde esta su proyecto
+#
 **Importante! Debe comprimir el workSpace que ya contiene el proyecto** 
 <img width="906" height="501" alt="image" src="https://github.com/user-attachments/assets/3d15b204-6c2e-4b6d-9392-4478a24d33ee" />
 
